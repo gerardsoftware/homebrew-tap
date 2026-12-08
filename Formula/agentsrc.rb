@@ -1,30 +1,30 @@
 class Agentsrc < Formula
   desc "Sync agent skills and MCP servers across coding tools"
   homepage "https://github.com/gerardsoftware/agentsrc"
-  version "0.6.0"
+  version "0.7.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/gerardsoftware/agentsrc/releases/download/v0.6.0/agentsrc-v0.6.0-macos-arm64.tar.gz"
-      sha256 "7bffb6c9dae6c7330088358c8c67fd85c70a74602320ea5a89fbff7d667588aa"
+      url "https://github.com/gerardsoftware/agentsrc/releases/download/v0.7.0/agentsrc-v0.7.0-macos-arm64.tar.gz"
+      sha256 "ae172c3f601fdd99f940a4bddc1eb33054e9a1cfb998e7820099c1523daccf18"
     end
 
     on_intel do
-      url "https://github.com/gerardsoftware/agentsrc/releases/download/v0.6.0/agentsrc-v0.6.0-macos-x64.tar.gz"
-      sha256 "30e589601a30c7d5d54d1844d543d640cc20b215253e0ac0f8c9f7d87adda5a4"
+      url "https://github.com/gerardsoftware/agentsrc/releases/download/v0.7.0/agentsrc-v0.7.0-macos-x64.tar.gz"
+      sha256 "66b26d715c9bf4e28edbda1611785975386347f80b7d4be895f1572ab259e39a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gerardsoftware/agentsrc/releases/download/v0.6.0/agentsrc-v0.6.0-linux-arm64.tar.gz"
-      sha256 "9dba2ded34b14664c22102a61857bdfacf3815ec69e7acdbb02b36571f8fd29d"
+      url "https://github.com/gerardsoftware/agentsrc/releases/download/v0.7.0/agentsrc-v0.7.0-linux-arm64.tar.gz"
+      sha256 "0a95adc6fd960897210c72a1096e7f0b642d305ff174c1cc3293a70060eaf30b"
     end
 
     on_intel do
-      url "https://github.com/gerardsoftware/agentsrc/releases/download/v0.6.0/agentsrc-v0.6.0-linux-x64.tar.gz"
-      sha256 "5774afdc759b629b010cb503506afd0b5fe68d36aae3ce647262a37b8e71007f"
+      url "https://github.com/gerardsoftware/agentsrc/releases/download/v0.7.0/agentsrc-v0.7.0-linux-x64.tar.gz"
+      sha256 "d678368a33bcb14505425976809119b4b5dbd1759e092bff81dc790324e1aecc"
     end
   end
 
