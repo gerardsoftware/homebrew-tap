@@ -35,7 +35,8 @@ class Agentsrc < Formula
 
   def install
     bin.install "arc"
-    bin.install_symlink "arc" => ["agents", "agentsrc"]
+    bin.install_symlink "arc" => "agents"
+    bin.install_symlink "arc" => "agentsrc"
     doc.install "tui-LICENSE.txt"
   end
 
