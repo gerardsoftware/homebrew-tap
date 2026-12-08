@@ -1,15 +1,28 @@
 # Gerard Software Homebrew Tap
 
-Install [G Code](https://github.com/gerardsoftware/gcode) on an Apple Silicon Mac:
+Homebrew packages for [Gerard Software](https://github.com/gerardsoftware). Desktop apps use casks; command-line tools use formulae.
+
+## Packages
+
+### agentsrc
+
+Sync agent skills and MCP servers across coding tools. Available on macOS and Linux, on ARM64 and x86-64.
+
+```sh
+brew install gerardsoftware/tap/agentsrc
+arc --version
+```
+
+### G Code
+
+A desktop workspace for coding agents, available on Apple Silicon Macs.
 
 ```sh
 brew install --cask gerardsoftware/tap/gcode
 ```
 
-This installs the desktop app from the official release. The current macOS build is unsigned; macOS may block it on first launch. See the [G Code install instructions](https://github.com/gerardsoftware/gcode#install) for other platforms and the standalone CLI.
+The current [G Code](https://github.com/gerardsoftware/gcode) macOS build is unsigned; macOS may block it on first launch. The G Code project lists other installers and the standalone CLI.
 
 ## Maintenance
 
-For a new stable G Code release, update the version and SHA-256 in `Casks/gcode.rb` using the published Apple Silicon DMG. On an Apple Silicon Mac, run `brew fetch --cask gerardsoftware/tap/gcode` to check the asset and checksum, then test installation and first launch.
-
-`brew livecheck --cask gerardsoftware/tap/gcode` checks the release feed; it does not edit the cask.
+Keep formulae in `Formula/` and casks in `Casks/`. Pin each official stable release asset and its SHA-256. For a version bump, verify the download, then test installation on the supported platforms. `brew livecheck` can check for new versions; it does not edit the tap.
