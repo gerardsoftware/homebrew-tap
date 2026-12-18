@@ -1,6 +1,6 @@
 cask "gcode" do
-  version "0.4.7"
-  sha256 "59a956311c8a7fba0080bc3278ee0fdb6786c09a559909806e758f0a8295e7fd"
+  version "0.4.8"
+  sha256 "b6e7a15c3a70e28e97bc148faaa03b926a37bda356b830b9cb0626249b741621"
 
   url "https://github.com/gerardsoftware/gcode/releases/download/v#{version}/G-Code-#{version}-arm64.dmg"
   name "G Code"
