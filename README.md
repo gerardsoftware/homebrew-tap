@@ -27,4 +27,8 @@ The current [G Code](https://github.com/gerardsoftware/gcode) macOS build is uns
 
 Keep formulae in `Formula/` and casks in `Casks/`. Pin each official stable release asset and its SHA-256. For a version bump, verify the download, then test installation on the supported platforms. `brew livecheck` can check for new versions; it does not edit the tap.
 
-The [update workflow](.github/workflows/sync-releases.yml) checks stable GitHub releases every six hours and opens PRs. Release workflows can also send a `homebrew-release-ready` repository dispatch with the package name after uploading all assets. Use **Run workflow** with dry run enabled to check without opening a PR. Package updates are reviewed and merged manually.
+The [update workflow](.github/workflows/sync-releases.yml) discovers existing recipes, verifies the latest stable release assets and GitHub SHA-256 digests, checks recipe syntax, and commits only the verified recipe update directly to the default branch. It never force-pushes or downgrades. Use **Run workflow** with dry run enabled to check without changing the tap.
+
+Release workflows call the [shared notifier](https://github.com/gerardsoftware/actions) after uploading all assets, supplying package name, release version, and an exact platform-to-asset filename map. The source repository must match the registered recipe's GitHub homepage. The initial recipe must be reviewed and added manually; the notifier cannot create recipes or edit install logic. Supported layouts are a single macOS cask, a formula with one universal binary, or formula stanzas under macOS/Linux and ARM/Intel blocks.
+
+Every six hours, the tap checks the latest stable release independently of notifications. It derives filenames from each recipe's existing versioned URLs; an asset naming change needs a successful explicit notification (or a reviewed recipe update). Legacy package-only notifications remain supported during migration.
